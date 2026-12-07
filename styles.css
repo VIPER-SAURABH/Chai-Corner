@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: black;
+    padding:15px 20px;
+    text-align: center;
+}
+.logo{
+   color: orange;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight:bold;
+   margin-right: 10px;
+}
+
+.nav-links a{
+    color:white;
+    text-transform: uppercase ;
+    text-decoration: none;
+    border: 1px solid orange;
+    padding:1px 5px;
+    border-radius: 20px;
+    margin:0px 5px;
+}
+
+.hero{
+    padding: 100px 20px 100px 22px;
+    background-color: brown;
+    text-align: center;
+}
+
+.hero-small{
+    font-style: italic;
+    color: aliceblue;
+}
+
+.hero-title{
+    text-transform: uppercase;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1px 10px;
+    margin: 10px;
+}
+
+.hero-text{
+    font-size: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-bottom:30px;
+}
+
+.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px ;
+    border: 1px solid white;
+    color:white;
+    border-radius: 20px;
+    background-color: black;
+    font-weight: bold;
+}
+
+.section{
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.section-title{
+    border-bottom: 2px solid red;
+    width: fit-content;
+    padding-bottom: 5px;
+    margin: 0 auto 25px;
+}
+
+.about-text{
+    width: 500px;
+    font-size: 20px;
+    margin: auto;
+}
+#menu{
+    background-color: beige;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.card{
+    min-height: 200px;
+    width: 250px;
+    margin: 10px;
+    padding: 15px;
+    background-color: aliceblue;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.card-icon{
+    height: 75px;
+    width: 75px;
+    background-color: peru;
+    font-size: 40px;
+    margin: 0px auto;
+    border-radius: 50%;
+    padding-top:8px ;
+    border: 2px dotted burlywood;
+}
+
+.card-title{
+    margin: 10px 0 6px;
+}
+
+.card-text{
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.price{
+    font-weight: bold;
+    color: brown;
+}
+
+.sold-out{
+    display: none;
+}
+
+.offer {
+    font-size: 16px;
+    text-align: center;
+    background-color: cyan;
+    padding: 20px;
+}
+
+.offer-text{
+    font-size: 20px;
+    margin: 0;
+}
+
+.reviews-box {
+    max-width: 600px;
+    height: 180px;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid red;
+    overflow: scroll;
+    background-color: coral;
+    text-align: left;
+}
+
+.review {
+    margin-bottom: 10px;
+}
+
+.reviewer {
+    font-weight: bold;
+}
+
+.info-box {
+    display: inline-block;
+    width: 240px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.info-title {
+    margin-bottom: 8px;
+}
+
+.closed {
+    color: red;
+    font-weight: bold;
+}
+
+.secret {
+    visibility: hidden;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
